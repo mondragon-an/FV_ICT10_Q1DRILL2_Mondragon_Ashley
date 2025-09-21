@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <title>drill 2</title>
+    <style>
+        
+        #main{
+            width: 755px;
+            padding: 50px;
+            margin-top: 30px;
+        }
+
+        body{
+            background-color: lightpink;
+            font-family: Zalando Sans Expanded;
+        }
+        #avg{
+            font-size: 40px;
+        }
+        #msg{
+            width: 755px;
+        }
+    </style>
+</head>
+<body> 
+
+<center>
+    <br>
+    <h1>student info sheet . ✦ ݁ ˖</h1>
+    <div id="main" class="form-control"> 
+        <p>name :</p>
+            <input class="form-control" type="text" id="name" placeholder="What is your name?"/>
+            <br> 
+        <p>age :</p>
+            <input class="form-control" type="text" id="age" placeholder="How old are you?"/>
+            <br>
+        <p>school :</p>
+            <input class="form-control" type="text" id="school" placeholder="What school do you go to?"/>
+            <br>
+            <br>
+            <button id="button" class="form-control btn btn-dark" type="submit" py-click="generate_msg">Generate Message</button>
+            <br>            
+    </div>
+<br>
+    <div class="form-control" id="msg">
+        <h4>student profile</h4>
+            <p id="name1"></p>            
+            <p id="age1"></p>            
+            <p id="school1"></p>
+            <br>
+            <h4>notes :</h4>
+            <p id="notes"></p>
+    </div>
+    <script type="py" src="2.py"></script>
+</center>
+</body>
+</html>
